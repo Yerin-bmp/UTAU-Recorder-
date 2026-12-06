@@ -16,12 +16,11 @@ jobs:
         run: |
           unzip -o "*.zip"
           SETTINGS=$(find . -name "settings.gradle" | head -n 1)
-          echo "Found settings.gradle at: $SETTINGS"
           PROJ_DIR=$(dirname "$SETTINGS")
           if [ "$PROJ_DIR" != "." ]; then
             cp -rf "$PROJ_DIR"/* .
           fi
-          ls -la
+          sed -i 's/overrides\.getJSONObject(alias)/overrides.optJSONObject(alias)/g' app/src/main/java/com/example/utaurecorder/OtoGenerator.java
 
       - name: Set up JDK 17
         uses: actions/setup-java@v4
