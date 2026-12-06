@@ -15,8 +15,13 @@ jobs:
       - name: Unzip project
         run: |
           unzip -o "*.zip"
-          if [ -d "UTAU_recorder" ]; then cp -r UTAU_recorder/* .; fi
-          if [ -d "UTAU Recorder" ]; then cp -r "UTAU Recorder"/* .; fi
+          SETTINGS=$(find . -name "settings.gradle" | head -n 1)
+          echo "Found settings.gradle at: $SETTINGS"
+          PROJ_DIR=$(dirname "$SETTINGS")
+          if [ "$PROJ_DIR" != "." ]; then
+            cp -rf "$PROJ_DIR"/* .
+          fi
+          ls -la
 
       - name: Set up JDK 17
         uses: actions/setup-java@v4
