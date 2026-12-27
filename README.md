@@ -9,7 +9,7 @@ A tool for recording and creating voicebanks for UTAU.
 | **v1.0** | Record CV minimum and CV standard voicebanks |
 | **v1.1** | + CVVC and VCV reclists, basic `oto.ini`, ability to add custom reclists |
 | **v2.0** | + `oto.ini` generation (manual adjustment required), `character.txt` setup, custom reclists |
-| **v3.0** | + improved `oto.ini` tuning, `readme.txt` and `install.txt` generation, `.frg`, `.platinum`, `.star`, `.dio` file generation, custom reclists; light theme (switchable from dark) |
+| **v3.0** | + improved `oto.ini` tuning, `readme.txt` and `install.txt` generation, `.frg`, `.platinum`, `.star`, `.dio` file generation,**ARPAsing English reclist**, custom reclists; light theme (switchable from dark) |
 
 ## Download
 
