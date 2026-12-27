@@ -1,2 +1,30 @@
-# UTAU-Recorder-
-UTAU voicebank recorder: record CV/VCV/CVVC voicebanks and generate oto.ini, character.txt, readme.txt, .frg and .platinum/.star/.dio files.
+# UTAU Recorder
+
+A tool for recording and creating voicebanks for UTAU.
+
+## Features by Version
+
+| Version | Features |
+|---------|----------|
+| **v1.0** | Record CV minimum and CV standard voicebanks |
+| **v1.1** | + CVVC and VCV reclists, basic `oto.ini` |
+| **v2.0** | + `oto.ini` generation (manual adjustment still required), `character.txt` setup |
+| **v3.0** | + improved `oto.ini` tuning, `readme.txt` and `install.txt` generation, `.frg`, `.platinum`, `.star`, `.dio` file generation; light theme (switchable from dark) |
+
+## Download
+
+Download the version you need from the [Releases](../../releases) section.
+
+## Usage
+
+1. Download the archive of the required version
+2. Extract it
+3. Run the application
+
+## Screenshots
+
+*(Add screenshots here later)*
+
+## License
+
+See the [LICENSE](LICENSE) file.
